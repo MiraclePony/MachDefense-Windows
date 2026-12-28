@@ -1,6 +1,8 @@
+[English](BUILD.en.md) · **简体中文**
+
 # 在 Windows 上构建
 
-只想玩游戏请[下载单文件 EXE](https://github.com/MiraclePony/MachDefense-Windows/releases/latest/download/MachDefense-CN.exe)。以下步骤供开发者在 Windows x64 上使用。
+只想玩游戏请[下载单文件 EXE](https://github.com/MiraclePony/MachDefense-Windows/releases/latest/download/MachDefense.exe)。以下步骤供开发者在 Windows x64 上使用。
 
 ## 环境与输入
 
@@ -13,8 +15,7 @@
 ~~~powershell
 python prepare.py ".\MachDefense v1.0.3 - (com.wemadeent.HeavyMachDefence).ipa"
 python build.py core host pack
-Copy-Item -LiteralPath .\MachDefense.exe -Destination .\MachDefense-CN.exe
-Get-FileHash -LiteralPath .\MachDefense-CN.exe -Algorithm SHA256
+Get-FileHash -LiteralPath .\MachDefense.exe -Algorithm SHA256
 ~~~
 
 `prepare.py` 检查本地 IPA 整体及素材匹配情况，将图像、音频和地图文件与 `src/Resources` 的表格和字形图集合并到 `assets`。构建程序将 Windows 原生代码、游戏核心、字体与资源打包到同一个 EXE。Windows 平台层使用 Win32、Direct3D 11 和 XAudio2。构建时间等因素可能导致文件校验值变化。
@@ -35,4 +36,4 @@ python build.py tests CampaignTests GameSessionTests CoreContentTests NaturalCam
 
 运行 `python build.py host qa` 可以额外构建 `QA.exe`。请将它放进独立空目录再运行。它会在工作目录内生成临时测试档案、画面帧与 `qa.log`，使用软件渲染并关闭外放。分别使用默认启动和[三种可选启动组合](OPTIONS.md)时，每次使用新目录。请勿把测试程序或其输出放进发行包。
 
-[返回项目首页](../README.md)
+[返回项目首页](../README.zh-CN.md)

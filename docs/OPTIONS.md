@@ -1,15 +1,17 @@
+[English](OPTIONS.en.md) · **简体中文**
+
 # 可选启动参数
 
-平时双击 `MachDefense-CN.exe` 即可按普通进度游玩。以下两个本地测试选项相互独立，**默认关闭**。没有联网开关，游戏也不会把开关状态写进存档或配置文件。
+平时双击 `MachDefense.exe` 即可按普通进度游玩。以下两个本地测试选项相互独立，**默认关闭**。没有联网开关，游戏也不会把开关状态写进存档或配置文件。
 
 请先退出正在运行的游戏，再在 EXE 所在文件夹打开 PowerShell，按需要选择一行运行。参数区分大小写。
 
 | 运行命令 | 本次启动的效果 |
 | --- | --- |
-| `.\MachDefense-CN.exe` | 正常解锁进度，购买图标禁用 |
-| `.\MachDefense-CN.exe --stage-unlock` | 在选关界面显示「解锁全部关卡」按钮 |
-| `.\MachDefense-CN.exe --credit-shop` | 启用战斗界面的信用点领取入口 |
-| `.\MachDefense-CN.exe --stage-unlock --credit-shop` | 同时显示两个入口 |
+| `.\MachDefense.exe` | 正常解锁进度，购买图标禁用 |
+| `.\MachDefense.exe --stage-unlock` | 在选关界面显示「解锁全部关卡」按钮 |
+| `.\MachDefense.exe --credit-shop` | 启用战斗界面的信用点领取入口 |
+| `.\MachDefense.exe --stage-unlock --credit-shop` | 同时显示两个入口 |
 
 ## 对存档的影响
 
@@ -21,4 +23,4 @@
 
 [win/host.hpp](../win/host.hpp) 的 `LocalOptions::read()` 只读取当前进程的命令行。[HostServices](../src/Sources/Core/Contracts/Game.hpp) 通过 `stageUnlockEnabled()` 与 `creditShopEnabled()` 提供两个功能开关，默认均返回 `false`。`openAllStages()` 与 `allStagesOpen()` 负责本次运行的选关状态。回归测试见 [win/qa.hpp](../win/qa.hpp)。
 
-[返回下载与操作说明](../README.md)
+[返回下载与操作说明](../README.zh-CN.md)

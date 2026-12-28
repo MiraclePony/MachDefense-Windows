@@ -1,3 +1,5 @@
+[English](NOTICE.en.md) · **简体中文**
+
 # 版权、素材来源与使用说明
 
 ## 粉丝交流声明
@@ -28,8 +30,4 @@
 
 如有素材权属、署名、发布范围等疑问，或需更正、移除相关内容，请通过游戏「支持 / Support」页所列邮箱联系维护者 hornball，注明作品、涉及的文件或页面及具体诉求。也可以通过 [GitHub Issues](https://github.com/MiraclePony/MachDefense-Windows/issues) 提交公开反馈。请勿在公开反馈中附个人证件、授权合同或账号信息。
 
-## Rights and credits
-
-This is a free, unofficial Windows fan port for personal evaluation and discussion. It does not imply endorsement by the original creators or publishers. Original game by **Hae-jun Byun**, art by **Jae-cheol Park**. All original game materials and marks remain the property of their respective rights holders. Windows port and Simplified Chinese localization by **CODEX**, maintained by **hornball**.
-
-Please delete the game build and its copies within 24 hours of downloading. This is a project request, not a statutory exemption or a license to redistribute the original assets. Separate open-source and third-party license terms remain in effect. For rights inquiries and removal requests, please contact the maintainer via **Support** on the stage selection screen.
+[返回项目首页](README.zh-CN.md)
